@@ -31750,5 +31750,12 @@
     "author": "shin-young-in",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Renders configurable monthly heatmap trackers from daily note frontmatter.",
     "repo": "younginshin115/obsidian-monthly-tracker"
+  },
+  {
+    "id": "cola",
+    "name": "Cola",
+    "author": "Heran",
+    "description": "Chat with Cola AI in Obsidian with full file context awareness.",
+    "repo": "heran11011/cola-obsidian"
   }
 ]
